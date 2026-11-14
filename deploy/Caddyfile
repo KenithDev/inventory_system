@@ -1,0 +1,37 @@
+# Caddy saca y renueva solo los certificados HTTPS (Let's Encrypt). Para eso
+# los registros DNS A de ambos dominios ya deben apuntar a la IP de la VM y los
+# puertos 80 y 443 deben estar abiertos en el firewall de Google Cloud.
+#
+# Los dominios vienen de prod.env (FRONTEND_DOMAIN y API_DOMAIN).
+
+{$API_DOMAIN} {
+	encode gzip zstd
+	reverse_proxy api:8000
+}
+
+{$FRONTEND_DOMAIN} {
+	root * /srv
+	encode gzip zstd
+
+	# Reglas de caché de la PWA.
+	@sw path /sw.js
+	header @sw Cache-Control "public, max-age=0, must-revalidate"
+
+	@manifest path /manifest.webmanifest
+	header @manifest Content-Type "application/manifest+json"
+
+	@assets path /assets/*
+	header @assets Cache-Control "public, max-age=31536000, immutable"
+
+	# Los archivos estáticos que no existen devuelven 404; el resto de rutas
+	# (las de React Router) caen en index.html.
+	@estaticos path /assets/* /icon-* /apple-touch-icon* /favicon* /manifest.webmanifest /sw.js /workbox-* /registerSW.js
+	handle @estaticos {
+		file_server
+	}
+
+	handle {
+		try_files {path} /index.html
+		file_server
+	}
+}

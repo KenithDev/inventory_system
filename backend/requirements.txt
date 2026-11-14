@@ -1,0 +1,44 @@
+# Dependencias de PRODUCCION. Es lo unico que se instala en el servidor.
+#
+# Las herramientas de desarrollo (pruebas, linter, Jupyter) estan en
+# requirements-dev.txt. Se separan porque en un plan gratuito con 512 MB de
+# memoria, cada paquete de mas cuenta: Jupyter y matplotlib solos anadian
+# cientos de MB a la imagen sin aportar nada en produccion.
+#
+# Para desarrollar:  pip install -r requirements-dev.txt
+
+# ── API ──
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.0
+
+# ── Base de datos ──
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.3
+
+# ── Seguridad: JWT y hash de contrasenas ──
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+python-multipart==0.0.20
+
+# ── Notificaciones push del navegador (RF05) ──
+pywebpush==2.4.0
+
+# ── Tareas programadas: entrenamiento, prediccion y cierre de indicadores ──
+apscheduler==3.11.0
+
+# ── Datos y machine learning (RF08-RF10) ──
+# LightGBM y XGBoost solo se importan cuando corre el entrenamiento, no al
+# arrancar el servidor: ver la nota en app/core/scheduler.py.
+pandas==2.2.3
+numpy==2.2.1
+scikit-learn==1.6.0
+lightgbm==4.5.0
+xgboost==3.2.0
+joblib==1.4.2
+
+# ── Lectura/escritura de Excel: catalogo e importacion de ventas (Fase 2) ──
+openpyxl==3.1.5

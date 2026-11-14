@@ -1,0 +1,3060 @@
+{
+  "_fuente": "RESUMEN MENSUAL-2026.xlsx — hojas '2026' y 'Hoja4'",
+  "_advertencia": "Especies fusionadas y renombradas: CAB (duplicado de C) y MAC (duplicado de M) se reasignaron a sus especies base. Nombres confirmados con el jefe de almacen (Plan de Fase 2, seccion 2).",
+  "familias": [
+    {
+      "codigo": "FIL",
+      "nombre": "FILETE"
+    },
+    {
+      "codigo": "GRA",
+      "nombre": "GRATED"
+    },
+    {
+      "codigo": "TIN",
+      "nombre": "TINAPA"
+    },
+    {
+      "codigo": "TSA",
+      "nombre": "T. SALMON"
+    },
+    {
+      "codigo": "TTO",
+      "nombre": "T. TOMATE"
+    },
+    {
+      "codigo": "TGR",
+      "nombre": "T/GRATED"
+    }
+  ],
+  "especies": [
+    {
+      "codigo": "AB",
+      "etiqueta": "Atún bonito"
+    },
+    {
+      "codigo": "B",
+      "etiqueta": "Bonito"
+    },
+    {
+      "codigo": "C",
+      "etiqueta": "Caballa"
+    },
+    {
+      "codigo": "CA",
+      "etiqueta": "Caballa en aceite"
+    },
+    {
+      "codigo": "J",
+      "etiqueta": "Jurel"
+    },
+    {
+      "codigo": "JA",
+      "etiqueta": "Jurel en aceite"
+    },
+    {
+      "codigo": "M",
+      "etiqueta": "Machete"
+    },
+    {
+      "codigo": "SAR",
+      "etiqueta": "Sardina"
+    },
+    {
+      "codigo": "YUM",
+      "etiqueta": "Yumbio"
+    }
+  ],
+  "productos": [
+    {
+      "sku": "FIL-C",
+      "familia_codigo": "FIL",
+      "familia_nombre": "FILETE",
+      "especie_codigo": "C",
+      "especie_etiqueta": "Caballa",
+      "saldo_2025": 782.0,
+      "saldo_jun_2026": 119.0
+    },
+    {
+      "sku": "FIL-AB",
+      "familia_codigo": "FIL",
+      "familia_nombre": "FILETE",
+      "especie_codigo": "AB",
+      "especie_etiqueta": "Atún bonito",
+      "saldo_2025": 1681.0,
+      "saldo_jun_2026": 1653.0
+    },
+    {
+      "sku": "FIL-B",
+      "familia_codigo": "FIL",
+      "familia_nombre": "FILETE",
+      "especie_codigo": "B",
+      "especie_etiqueta": "Bonito",
+      "saldo_2025": 5136.0,
+      "saldo_jun_2026": 9362.0
+    },
+    {
+      "sku": "FIL-J",
+      "familia_codigo": "FIL",
+      "familia_nombre": "FILETE",
+      "especie_codigo": "J",
+      "especie_etiqueta": "Jurel",
+      "saldo_2025": 2950.0,
+      "saldo_jun_2026": 2926.0
+    },
+    {
+      "sku": "GRA-C",
+      "familia_codigo": "GRA",
+      "familia_nombre": "GRATED",
+      "especie_codigo": "C",
+      "especie_etiqueta": "Caballa",
+      "saldo_2025": 5484.0,
+      "saldo_jun_2026": 5085.0
+    },
+    {
+      "sku": "GRA-J",
+      "familia_codigo": "GRA",
+      "familia_nombre": "GRATED",
+      "especie_codigo": "J",
+      "especie_etiqueta": "Jurel",
+      "saldo_2025": 594.5,
+      "saldo_jun_2026": 453.5
+    },
+    {
+      "sku": "GRA-JA",
+      "familia_codigo": "GRA",
+      "familia_nombre": "GRATED",
+      "especie_codigo": "JA",
+      "especie_etiqueta": "Jurel en aceite",
+      "saldo_2025": 827.0,
+      "saldo_jun_2026": 1769.0
+    },
+    {
+      "sku": "GRA-CA",
+      "familia_codigo": "GRA",
+      "familia_nombre": "GRATED",
+      "especie_codigo": "CA",
+      "especie_etiqueta": "Caballa en aceite",
+      "saldo_2025": 13951.0,
+      "saldo_jun_2026": 11092.0
+    },
+    {
+      "sku": "TIN-J",
+      "familia_codigo": "TIN",
+      "familia_nombre": "TINAPA",
+      "especie_codigo": "J",
+      "especie_etiqueta": "Jurel",
+      "saldo_2025": 4386.0,
+      "saldo_jun_2026": 2326.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "familia_codigo": "TIN",
+      "familia_nombre": "TINAPA",
+      "especie_codigo": "SAR",
+      "especie_etiqueta": "Sardina",
+      "saldo_2025": 0.0,
+      "saldo_jun_2026": 75.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "familia_codigo": "TIN",
+      "familia_nombre": "TINAPA",
+      "especie_codigo": "C",
+      "especie_etiqueta": "Caballa",
+      "saldo_2025": 1808.0,
+      "saldo_jun_2026": 1808.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "familia_codigo": "TIN",
+      "familia_nombre": "TINAPA",
+      "especie_codigo": "M",
+      "especie_etiqueta": "Machete",
+      "saldo_2025": 0.0,
+      "saldo_jun_2026": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "familia_codigo": "TSA",
+      "familia_nombre": "T. SALMON",
+      "especie_codigo": "C",
+      "especie_etiqueta": "Caballa",
+      "saldo_2025": 34.0,
+      "saldo_jun_2026": 34.0
+    },
+    {
+      "sku": "TSA-J",
+      "familia_codigo": "TSA",
+      "familia_nombre": "T. SALMON",
+      "especie_codigo": "J",
+      "especie_etiqueta": "Jurel",
+      "saldo_2025": 18.0,
+      "saldo_jun_2026": 18.0
+    },
+    {
+      "sku": "TTO-M",
+      "familia_codigo": "TTO",
+      "familia_nombre": "T. TOMATE",
+      "especie_codigo": "M",
+      "especie_etiqueta": "Machete",
+      "saldo_2025": 2590.0,
+      "saldo_jun_2026": 3171.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "familia_codigo": "TTO",
+      "familia_nombre": "T. TOMATE",
+      "especie_codigo": "YUM",
+      "especie_etiqueta": "Yumbio",
+      "saldo_2025": 0.0,
+      "saldo_jun_2026": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "familia_codigo": "TTO",
+      "familia_nombre": "T. TOMATE",
+      "especie_codigo": "C",
+      "especie_etiqueta": "Caballa",
+      "saldo_2025": 0.0,
+      "saldo_jun_2026": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "familia_codigo": "TTO",
+      "familia_nombre": "T. TOMATE",
+      "especie_codigo": "J",
+      "especie_etiqueta": "Jurel",
+      "saldo_2025": 2176.0,
+      "saldo_jun_2026": 966.0
+    },
+    {
+      "sku": "TGR-C",
+      "familia_codigo": "TGR",
+      "familia_nombre": "T/GRATED",
+      "especie_codigo": "C",
+      "especie_etiqueta": "Caballa",
+      "saldo_2025": 1172.0,
+      "saldo_jun_2026": 1172.0
+    },
+    {
+      "sku": "TGR-J",
+      "familia_codigo": "TGR",
+      "familia_nombre": "T/GRATED",
+      "especie_codigo": "J",
+      "especie_etiqueta": "Jurel",
+      "saldo_2025": 3066.0,
+      "saldo_jun_2026": 3065.0
+    }
+  ],
+  "demanda_historica_mensual": [
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 289.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 19.5
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 327.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 4.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 3534.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 650.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 1,
+      "cantidad": 26.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 149.5
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 32.5
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 32.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 11.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 54.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 255.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 51.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 2055.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 73.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 204.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 300.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 840.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 1800.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 3,
+      "cantidad": 570.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 258.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 624.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 3.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 9.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 10.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 800.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 4,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 215.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 5.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 351.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 2.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 1023.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 3049.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 280.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 5,
+      "cantidad": 15.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 420.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2025,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 92.5
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.5
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 52.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 348.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 1484.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 1,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 68.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 767.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 11.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 2.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 3.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 500.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 1120.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 2,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 923.5
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 12.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 195.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 4.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 7.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 19.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 5.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 303.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 301.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 3,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 135.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 6.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 4.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 120.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 121.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 4.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 746.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 4,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 132.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 3.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 17.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 8.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 313.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 1.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 5,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 64.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 5.5
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 136.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 56.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 33.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 938.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 1253.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 8.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 526.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 6,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 7,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 8,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 9,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 10,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 11,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-C",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-AB",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-B",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "FIL-J",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-C",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-J",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-JA",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "GRA-CA",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-J",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-SAR",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-CAB",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TIN-MAC",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-C",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TSA-J",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-M",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-YUM",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-C",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TTO-J",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-C",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    },
+    {
+      "sku": "TGR-J",
+      "anio": 2026,
+      "mes": 12,
+      "cantidad": 0.0
+    }
+  ]
+}

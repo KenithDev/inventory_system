@@ -1,0 +1,41 @@
+# ── Entorno ──
+.env
+.env.local
+*.env
+!.env.example
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# ── Node ──
+# El frontend vive en su propio repositorio; esto queda por si alguien clona
+# ambos proyectos dentro de esta carpeta.
+node_modules/
+npm-debug.log*
+
+# ── Machine learning ──
+backend/app/ml/artifacts/*.pkl
+backend/app/ml/artifacts/*.joblib
+mlruns/
+.ipynb_checkpoints/
+
+# ── Editores ──
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ── Docker ──
+pgdata/

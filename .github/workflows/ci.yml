@@ -1,0 +1,174 @@
+name: CI Pipeline
+
+# Solo integración continua: lint, migraciones, pruebas y que la imagen
+# compile. El despliegue a producción (VM de Google Cloud) se hace a mano con
+# deploy/actualizar.sh; este pipeline no publica imágenes ni entra a ningún
+# servidor.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Cancela ejecuciones en cola si se hace un nuevo push a la misma rama o PR
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ============================================================================
+  # STAGE 1: Calidad de Código y Análisis Estático (Fast Fail en segundos)
+  # ============================================================================
+  lint:
+    name: "Stage 1: Lint & Code Quality"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements-dev.txt
+
+      - name: Instalar linter ligero
+        run: pip install ruff==0.8.4
+
+      - name: Ejecutar Ruff Linter
+        run: ruff check .
+
+  # ============================================================================
+  # STAGE 2: Migraciones, Pruebas Automatizadas y Cobertura
+  # ============================================================================
+  tests:
+    name: "Stage 2: Migraciones, Pruebas & Cobertura"
+    needs: [lint]
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: inventario_test
+          POSTGRES_USER: inv
+          POSTGRES_PASSWORD: inv_test
+        ports:
+          - "5432:5432"
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    # Valores fijos y desechables: la base de pruebas vive solo dentro de este
+    # job, así que no hace falta ninguna variable ni secreto del repositorio.
+    env:
+      DATABASE_URL: postgresql+psycopg://inv:inv_test@localhost:5432/inventario_test
+      SECRET_KEY: clave-solo-para-ci-no-usar-en-produccion
+      ALGORITHM: HS256
+      ACCESS_TOKEN_EXPIRE_MINUTES: "60"
+      REFRESH_TOKEN_EXPIRE_DAYS: "7"
+      ENVIRONMENT: test
+      TZ: America/Lima
+      CORS_ORIGINS: http://localhost:5173
+
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements-dev.txt
+
+      - name: Instalar dependencias (una sola vez)
+        run: pip install -r requirements-dev.txt
+
+      - name: Aplicar migraciones con Alembic
+        run: alembic upgrade head
+
+      - name: Verificar coherencia de modelos vs migraciones
+        run: |
+          alembic check || (echo "::error::Hay cambios en los modelos sin migración. Ejecuta: alembic revision --autogenerate" && exit 1)
+
+      - name: Ejecutar pruebas automatizadas con pytest
+        run: pytest --cov=app --cov-report=term-missing --cov-report=xml:coverage.xml
+
+      - name: Subir reporte de cobertura como artefacto
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coverage-report
+          path: backend/coverage.xml
+          retention-days: 7
+
+  # ============================================================================
+  # STAGE 3: Verificar que la imagen Docker compila (no se publica)
+  # ============================================================================
+  docker:
+    name: "Stage 3: Build Imagen Docker"
+    needs: [tests]
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Construir imagen
+        uses: docker/build-push-action@v5
+        with:
+          context: ./backend
+          file: ./backend/Dockerfile
+          push: false
+          tags: inventory-backend:verify
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  # ============================================================================
+  # STAGE 4: Resumen y Estado Global del Pipeline
+  # ============================================================================
+  ci-status:
+    name: "Stage 4: CI Pipeline Status"
+    needs: [lint, tests, docker]
+    if: always()
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Evaluar resultado de todos los stages
+        run: |
+          LINT_STATUS="${{ needs.lint.result }}"
+          TESTS_STATUS="${{ needs.tests.result }}"
+          DOCKER_STATUS="${{ needs.docker.result }}"
+
+          echo "=== RESUMEN DE ESTADOS DE CI ==="
+          echo "1. Lint & Code Quality:  $LINT_STATUS"
+          echo "2. Tests & Migrations:   $TESTS_STATUS"
+          echo "3. Docker Build:         $DOCKER_STATUS"
+
+          if [ "$LINT_STATUS" != "success" ] || \
+             [ "$TESTS_STATUS" != "success" ] || \
+             [ "$DOCKER_STATUS" != "success" ]; then
+            echo "::error::Uno o más stages del pipeline fallaron."
+            exit 1
+          fi
+          echo "::notice::CI completado con éxito."

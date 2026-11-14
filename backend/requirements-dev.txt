@@ -1,0 +1,26 @@
+# Dependencias de DESARROLLO. Incluyen las de produccion.
+#
+# Instalar con:  pip install -r requirements-dev.txt
+#
+# El servidor NO instala este archivo: alli se usa requirements.txt, que deja
+# fuera Jupyter, matplotlib y las herramientas de prueba para que la imagen
+# quepa en el plan gratuito.
+
+-r requirements.txt
+
+# ── Notebook de experimentacion (RF08): capa delgada sobre app/ml/, nunca
+# reimplementa el pipeline real ──
+jupyter==1.1.1
+ipykernel==7.3.0
+matplotlib==3.10.9
+
+# ── Lectura del Excel original de la fabrica ──
+# Solo hace falta para regenerar data/catalogo_inicial.json a partir de
+# RESUMEN MENSUAL-2026.xlsx. El seed lee el JSON, no el Excel.
+openpyxl==3.1.5
+
+# ── Calidad: pruebas y analisis estatico ──
+pytest==8.3.4
+pytest-cov==6.0.0
+httpx==0.28.1
+ruff==0.8.4

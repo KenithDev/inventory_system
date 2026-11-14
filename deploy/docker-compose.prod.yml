@@ -1,0 +1,76 @@
+# ─────────────────────────────────────────────────────────────
+# Despliegue de PRODUCCIÓN en una sola VM (Google Cloud u otra):
+#   db    → PostgreSQL 16 con volumen persistente
+#   api   → este backend (FastAPI)
+#   caddy → sirve la PWA compilada y hace de proxy HTTPS para la API
+#
+# Espera los dos repositorios uno al lado del otro:
+#   ~/inventory_system            (este)
+#   ~/inventory_system_frontend
+#
+# Uso, desde esta carpeta (deploy/):
+#   cp prod.env.example prod.env     # y rellenarlo
+#   docker compose -f docker-compose.prod.yml --env-file prod.env up -d --build
+# ─────────────────────────────────────────────────────────────
+
+name: inventario
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      TZ: America/Lima
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    # Sin "ports": la base no queda expuesta a internet, solo a la API.
+
+  api:
+    build: ../backend
+    restart: unless-stopped
+    env_file: prod.env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      ENVIRONMENT: production
+      CORS_ORIGINS: https://${FRONTEND_DOMAIN}
+    volumes:
+      # Los modelos entrenados (.pkl) sobreviven a cada redeploy.
+      - ml_artifacts:/code/app/ml/artifacts
+    depends_on:
+      db:
+        condition: service_healthy
+
+  caddy:
+    build:
+      context: ../../inventory_system_frontend
+      dockerfile: Dockerfile.prod
+      args:
+        VITE_API_URL: https://${API_DOMAIN}
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      FRONTEND_DOMAIN: ${FRONTEND_DOMAIN}
+      API_DOMAIN: ${API_DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  ml_artifacts:
+  caddy_data:
+  caddy_config:
